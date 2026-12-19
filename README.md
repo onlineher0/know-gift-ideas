@@ -26,22 +26,30 @@ In Claude Code:
 
 ## Affiliate links disclosure
 
-Product links are affiliate links through Awin: Know Gift Ideas may earn a commission if you buy, at no extra cost to you. Ranking is by relevance, never by commission.
+Product links are affiliate links through Awin. We earn a commission on some links, at no extra cost to you. Our ranking does not use commission: results are not ordered by what partners pay.
 
 ## Data handling
 
 - No accounts and no sign-in.
-- The service receives only the search details Claude sends (such as recipient, occasion, interests, budget or search words), never your name, email or conversation.
-- Link clicks are logged with time, product, source and a crawler flag only. No IP addresses are stored.
+- The service receives only the search details Claude sends (such as recipient, occasion, interests, budget or search words). It does not receive your conversation. Search words are free text and the service does not ask for your name, email address or postal address, so please do not put personal details in a search.
+- Searches are not saved to a database or file. To answer repeat searches faster, recent search details and results stay in server memory. After 6 hours an entry is no longer used; it is deleted at the next search or when the server shuts down, whichever comes first.
+- The click record holds only the time, product, source and a crawler flag. It holds no IP address or other personal data.
+- The service runs on Vercel, which processes your IP address to deliver each request. Vercel's request logs record details such as your IP address, the address requested, the time and your browser's user agent, for a limited period set by our hosting plan.
 - Awin and retailers may set affiliate cookies when you follow a product link.
-- Service providers: Vercel (hosting), Supabase (product catalogue).
+- Service providers: Vercel (hosting and request logs), Supabase (product catalogue search).
 
 ## Tools
 
 Find gifts, search products, compare products, product details and gift categories.
 
+## Support
+
+- Report a problem or ask a question: https://github.com/onlineher0/know-gift-ideas/issues
+
 ## Links
 
+- Documentation: https://github.com/onlineher0/know-gift-ideas#readme
+- Source repository: https://github.com/onlineher0/know-gift-ideas
 - Website: https://tryknow.app
 - Connector: https://gifts.tryknow.app/mcp/claude
 - Privacy policy: https://gifts.tryknow.app/privacy

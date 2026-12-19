@@ -2,13 +2,15 @@
   "name": "know",
   "displayName": "Know Gift Ideas",
   "version": "0.2.0",
-  "description": "Gift ideas from the Know app's catalogue of UK retailers: find gifts by person, occasion, interest and budget, and compare products.",
+  "description": "Gift ideas from the Know app's catalogue of UK retailers: find gifts by person, occasion, interest and budget, and compare products. We earn a commission on some links.",
   "author": {
     "name": "Mersudin Forbes",
     "url": "https://tryknow.app"
   },
   "homepage": "https://tryknow.app",
   "privacyPolicyUrl": "https://gifts.tryknow.app/privacy",
+  "repository": "https://github.com/onlineher0/know-gift-ideas",
+  "bugs": "https://github.com/onlineher0/know-gift-ideas/issues",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "gifts",

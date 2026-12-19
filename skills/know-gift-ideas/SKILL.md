@@ -29,7 +29,7 @@ Do not use it for questions that are not about buying something.
 
 ## Rules
 
-- **Say the links are affiliate links.** Every reply with products includes a short line such as "Links are affiliate links (Ad): Know may earn a commission." Never leave this out.
+- **Say the links are affiliate links.** Every reply with products includes a short line such as "Links are affiliate links (Ad): we earn a commission on some links." Never leave this out.
 - Use only the prices, retailers and links the tools return. Prices can change: say "about" or "at the time checked", and never promise stock or delivery.
 - Never make up products, ids or links. If the tools find nothing, say so and suggest a broader search (higher budget, fewer interests).
 - Do not push one product or claim a product is "the best". Offer options and let the user choose.
