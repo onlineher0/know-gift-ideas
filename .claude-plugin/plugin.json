@@ -10,7 +10,8 @@
   "homepage": "https://tryknow.app",
   "privacyPolicyUrl": "https://gifts.tryknow.app/privacy",
   "repository": "https://github.com/onlineher0/know-gift-ideas",
-  "bugs": "https://github.com/onlineher0/know-gift-ideas/issues",
+  "documentationUrl": "https://github.com/onlineher0/know-gift-ideas#readme",
+  "supportUrl": "https://github.com/onlineher0/know-gift-ideas/issues",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "gifts",
