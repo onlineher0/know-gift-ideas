@@ -1,0 +1,28 @@
+{
+  "name": "know",
+  "displayName": "Know Gift Ideas",
+  "version": "0.2.0",
+  "description": "Gift ideas from the Know app's catalogue of UK retailers: find gifts by person, occasion, interest and budget, and compare products.",
+  "author": {
+    "name": "Mersudin Forbes",
+    "url": "https://tryknow.app"
+  },
+  "homepage": "https://tryknow.app",
+  "privacyPolicyUrl": "https://gifts.tryknow.app/privacy",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "gifts",
+    "gift ideas",
+    "shopping",
+    "products",
+    "know"
+  ],
+  "icon": "./.claude-plugin/icon.svg",
+  "skills": "./skills/",
+  "mcpServers": {
+    "know": {
+      "type": "http",
+      "url": "https://gifts.tryknow.app/mcp/claude"
+    }
+  }
+}
