@@ -18,10 +18,7 @@
     "gift ideas",
     "shopping",
     "products",
-    "know",
-    "presents",
-    "birthday",
-    "gift finder"
+    "know"
   ],
   "icon": "./.claude-plugin/icon.svg",
   "skills": "./skills/",
