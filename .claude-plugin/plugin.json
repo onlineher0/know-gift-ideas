@@ -23,7 +23,7 @@
     "birthday",
     "gift finder"
   ],
-  "icon": "./.claude-plugin/icon.svg",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills/",
   "mcpServers": {
     "know": {
