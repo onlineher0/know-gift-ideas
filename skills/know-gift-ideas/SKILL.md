@@ -1,6 +1,6 @@
 ---
 name: know-gift-ideas
-description: Use when the user wants gift ideas, asks what to buy someone, needs a present for an occasion (birthday, Christmas, Secret Santa, anniversary, thank-you, housewarming, Mother's or Father's Day), or wants shopping options or a product comparison within a budget. Finds real products from UK retailers with Know.
+description: Use when the user wants gift ideas, asks what to buy someone, needs a present for an occasion (birthday, Christmas, Secret Santa, anniversary, Mother's or Father's Day), or wants shopping options or a product comparison within a budget. Finds real products from UK retailers with Know.
 ---
 
 # Gift ideas with Know
